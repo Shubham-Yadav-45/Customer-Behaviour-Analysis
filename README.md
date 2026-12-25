@@ -28,7 +28,7 @@ The dataset contains customer information such as:
 ## Tools Used
 
 - Python (Pandas)
-- MySQL
+- MSSQL
 - Power BI
 - Microsoft Excel
 
