@@ -1,20 +1,4 @@
-/*
-Customer Behaviour Analysis - MSSQL Version
-Converted from the original MySQL shopping_behavior.sql
 
-Before running:
-1. Import the CSV data into SQL Server.
-2. Make sure the table is named dbo.customer.
-3. Make sure the column names match the original dataset.
-
-This script creates the database if it does not already exist.
-*/
-
-IF DB_ID(N'Customer_Behaviour') IS NULL
-BEGIN
-    EXEC(N'CREATE DATABASE Customer_Behaviour');
-END;
-GO
 
 USE Customer_Behaviour;
 GO
