@@ -38,7 +38,7 @@ The dataset contains customer information such as:
 
 1. Data Cleaning using Python
 2. Data Transformation using Pandas
-3. Loading Data into MySQL
+3. Loading Data into MSSQL
 4. SQL Analysis
 5. Dashboard Creation in Power BI
 
